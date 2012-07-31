@@ -1,10 +1,10 @@
 # Der Clou!   SDL Port v2.6
 
 ### Original version by
-neo Software Produktions GmbH
+* neo Software Produktions GmbH
 
 ### Port by
-Vasco Alexandre da Silva Costa
+* Vasco Alexandre da Silva Costa
 
 ### Thanks to
 * Thomas Trummer for the HSC music code and valuable insight
@@ -51,9 +51,9 @@ PC version only.
 
 It also autodetects the language: German/English/French/Spanish/Slovak.
 
-The game tries to load the datafiles from the directory pointed by the environment variable 'DERCLOU_ROOTDIR'. Failing that it will try to load them from the current directory.
+The game tries to load the datafiles from the directory pointed by the environment variable `DERCLOU_ROOTDIR`. Failing that it will try to load them from the **current directory**.
 
-(`DERCLOU_ROOTDIR` seems busted. Please use the current directory for now.)
+_`DERCLOU_ROOTDIR` seems busted. Please use the current directory for now._
 
 The free datafiles (German) can no longer be downloaded from the neo website. The website has been down for some time. I put these files in a tarball here (2.3M).
 
