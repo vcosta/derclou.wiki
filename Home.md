@@ -10,7 +10,7 @@ Der Clou! - SDL Port v2.6
 * [Thomas Trummer](http://www.antaresdesign.de/theclue!/) for the HSC music code and valuable insight
 * Jens Granseuer for patches and bug reports
 
-_Please read the [license summary](https://raw.github.com/vcosta/derclou/master/LICENSE) and the [neo license](https://raw.github.com/vcosta/derclou/blob/master/publiclicencecontract.doc) before proceeding._
+_Please read the [license summary](https://raw.github.com/vcosta/derclou/master/LICENSE) and the [neo license](https://raw.github.com/vcosta/derclou/master/publiclicencecontract.doc) before proceeding._
 
 ***
 
