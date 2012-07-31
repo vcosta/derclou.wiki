@@ -39,7 +39,7 @@ Here is the command line usage:
         -t         - trainer
     -------------------------------------------------------------------------------
 
-## Implementation
+### Implementation
 
 The game autodetects the following data files:
 * Der Clou!
