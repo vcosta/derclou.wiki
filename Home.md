@@ -19,7 +19,7 @@ There are no binary packages available at this moment.
 
 v2.6 source code (219K)
 
-Der Clou! - SDL Port requires SDL 1.2.4 to install.
+Der Clou! - **SDL Port** requires **SDL 1.2.4** to install.
 
 ### Instructions
 To run the game type `derclou`.
