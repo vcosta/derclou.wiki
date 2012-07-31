@@ -10,7 +10,7 @@ Der Clou! - SDL Port v2.6
 * [Thomas Trummer](http://www.antaresdesign.de/theclue!/) for the HSC music code and valuable insight
 * Jens Granseuer for patches and bug reports
 
-Please read the license summary and the neo license before proceeding.
+_Please read the license summary and the neo license before proceeding._
 
 ***
 
@@ -19,7 +19,7 @@ There are no binary packages available at this moment.
 
 v2.6 source code (219K)
 
-Der Clou! - **SDL Port** requires **SDL 1.2.4** to install.
+Der Clou! - _SDL Port_ requires _SDL 1.2.4_ to install.
 
 ### Instructions
 To run the game type `derclou`.
@@ -55,7 +55,7 @@ The game tries to load the datafiles from the directory pointed by the environme
 
 _`DERCLOU_ROOTDIR` seems busted. Please use the current directory for now._
 
-The free datafiles (_German_) can no longer be downloaded from the neo website. The website has been down for some time. I put these files in a tarball here (2.3M).
+The free datafiles _(German)_ can no longer be downloaded from the neo website. The website has been down for some time. I put these files in a tarball here (2.3M).
 
 Just `cd` into the created directory and run `derclou` to play.
 
