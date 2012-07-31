@@ -7,7 +7,7 @@
 * Vasco Alexandre da Silva Costa
 
 ### Thanks to
-* Thomas Trummer for the HSC music code and valuable insight
+* [Thomas Trummer](http://www.antaresdesign.de/theclue!/) for the HSC music code and valuable insight
 * Jens Granseuer for patches and bug reports
 
 Please read the license summary and the neo license before proceeding.
