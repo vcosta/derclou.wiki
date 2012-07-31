@@ -55,11 +55,11 @@ The game tries to load the datafiles from the directory pointed by the environme
 
 _`DERCLOU_ROOTDIR` seems busted. Please use the current directory for now._
 
-The free datafiles (German) can no longer be downloaded from the neo website. The website has been down for some time. I put these files in a tarball here (2.3M).
+The free datafiles (**German**) can no longer be downloaded from the neo website. The website has been down for some time. I put these files in a tarball here (2.3M).
 
 Just `cd` into the created directory and run `derclou` to play.
 
-The English datafiles have not been released by neo Software since they do not own the copyright for them. Not that you should have much trouble finding them...
+The **English** datafiles have not been released by neo Software since they do not own the copyright for them. Not that you should have much trouble finding them...
 
 ### Bugs
 
