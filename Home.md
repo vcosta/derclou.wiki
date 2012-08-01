@@ -32,7 +32,7 @@ Here is the command line usage:
     Flags:
         -d[<num>]  - enable debug output (debug level [1])
         -f         - fullscreen mode
-	-g<mode>   - graphics mode (normal,2x,linear2x)
+        -g<mode>   - graphics mode (normal,2x,linear2x)
         -h         - show help
         -m<num>    - set music volume to <num> (0-255)
         -s<num>    - set sfx volume to <num> (0-255)
