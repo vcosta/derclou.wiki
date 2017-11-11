@@ -1,4 +1,4 @@
-Der Clou! - SDL Port v2.6
+Der Clou! - SDL Port
 
 ## Original version by
 * neo Software Produktions GmbH
