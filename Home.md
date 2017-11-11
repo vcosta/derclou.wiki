@@ -61,7 +61,7 @@ The intro animation is stored in [IFF-ANIM](http://wiki.amigaos.net/wiki/ANIM_IF
 The text files are (IIRC) plain [Latin-1](https://en.wikipedia.org/wiki/ISO/IEC_8859-1) text (XOR) encrypted with a 1 byte key.
 
 The PC sound samples are in [Creative Voice (VOC)](http://sox.sourceforge.net/AudioFormats-11.html) format. The music is in HSC-Tracker format ([AdPlug](http://adplug.sourceforge.net/) can play it).
-To play the music we use a Yamaha chip (i think it's the SoundBlaster or Adlib one) emulator.
+To play the music we use a Yamaha OPL chip emulator.
 
 The game was developed by "...and avoid panic." I assume it was a development team inside neo.
 
