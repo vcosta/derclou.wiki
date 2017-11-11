@@ -58,7 +58,7 @@ Enjoy!
 
 # Developer Info
 The intro animation is stored in IFF ANIM format.
-The PC sound samples are in VOC format. the text files are (IIRC) plain ISO-8859-1 text with (XOR) encryption with a one byte key.
+The PC sound samples are in VOC format. the text files are (IIRC) plain ISO-8859-1 text with (XOR) encryption with a 1 byte key.
 The music IIRC is in HSC tracker format (Adplug can play it).
 To do the music we use a Yamaha chip (i think it's the SoundBlaster or Adlib one) emulator.
 The game images are also stored in IFF ILBM format.
