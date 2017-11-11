@@ -1,6 +1,6 @@
 # Der Clou! - SDL Port
 
-## Original version by
+### Original version by
 * neo Software Produktions GmbH
 
 ### Port by
