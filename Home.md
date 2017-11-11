@@ -63,8 +63,8 @@ The text files are (IIRC) plain [Latin-1](https://en.wikipedia.org/wiki/ISO/IEC_
 The PC sound samples are in [Creative Voice (VOC)](http://sox.sourceforge.net/AudioFormats-11.html) format. The music is in HSC-Tracker format ([AdPlug](http://adplug.sourceforge.net/) can play it).
 To play the music we use a Yamaha chip (i think it's the SoundBlaster or Adlib one) emulator.
 
-The game was developed by "...and avoid panic." i assume it was a development team inside NEO.
+The game was developed by "...and avoid panic." I assume it was a development team inside neo.
 
-The main game developer was AFAIK [Kaweh Kazemi](http://www.mobygames.com/developer/sheet/view/developerId,57034/) from Austria. Hannes Seifert wrote the sound code (HSC tracker).
+The main game developer was AFAIK [Kaweh Kazemi](http://www.mobygames.com/developer/sheet/view/developerId,57034/) from Austria. Hannes Seifert wrote the sound code (HSC tracker). Both from neo.
 
 The English translation was done by, I think, Kompart UK. 
