@@ -65,6 +65,6 @@ To play the music we use a Yamaha OPL chip emulator.
 
 The game was developed by "...and avoid panic." I assume it was a development team inside neo.
 
-AFAIK the main game developer was [Kaweh Kazemi](http://www.mobygames.com/developer/sheet/view/developerId,57034/) from Austria. Hannes Seifert wrote the sound code (HSC tracker). Both from neo Software Produktions (Vienna, Austria).
+AFAIK the main game developer was [Kaweh Kazemi](http://www.mobygames.com/developer/sheet/view/developerId,57034/) from Austria. Hannes Seifert wrote the sound code (HSC tracker). Both were neo Software Produktions (Vienna, Austria) founders.
 
 The English translation was done by, I think, someone at Kompart UK. 
