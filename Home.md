@@ -12,8 +12,6 @@ Der Clou! - SDL Port v2.6
 
 _Please read the [license summary](https://raw.github.com/vcosta/derclou/master/LICENSE) and the [neo license](https://raw.github.com/vcosta/derclou/master/publiclicencecontract.doc) before proceeding._
 
-***
-
 ### Instructions
 To run the game type `derclou`.
 
