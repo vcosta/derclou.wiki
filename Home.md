@@ -60,11 +60,11 @@ Enjoy!
 The intro animation is stored in [IFF-ANIM](http://wiki.amigaos.net/wiki/ANIM_IFF_CEL_Animations) format. The game images are also stored in [IFF-ILBM](http://wiki.amigaos.net/wiki/ILBM_IFF_Interleaved_Bitmap) format.
 The text files are (IIRC) plain [Latin-1](https://en.wikipedia.org/wiki/ISO/IEC_8859-1) text (XOR) encrypted with a 1 byte key.
 
-The PC sound samples are in [Creative Voice (VOC)](http://sox.sourceforge.net/AudioFormats-11.html) format. The music is in HSC-Tracker format ([AdPlug](http://adplug.sourceforge.net/) can play it).
+The PC sound samples are in [Creative Voice (VOC)](http://sox.sourceforge.net/AudioFormats-11.html) format. The music is in [HSC-Tracker](http://www.pouet.net/prod.php?which=64313) format ([AdPlug](http://adplug.sourceforge.net/) can play it).
 To play the music we use a Yamaha OPL chip emulator.
 
 The game was developed by "...and avoid panic." I assume it was a development team inside neo.
 
-AFAIK the main game developer was [Kaweh Kazemi](http://www.mobygames.com/developer/sheet/view/developerId,57034/) from Austria. Hannes Seifert wrote the sound code (HSC tracker). Both were neo Software Produktions (Vienna, Austria) founders.
+AFAIK the main game developer was [Kaweh Kazemi](http://www.mobygames.com/developer/sheet/view/developerId,57034/) from Austria. Hannes Seifert wrote the sound code (HSC-Tracker). Both were neo Software Produktions (Vienna, Austria) founders.
 
 The English translation was done by, I think, someone at Kompart UK. 
