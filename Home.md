@@ -66,3 +66,16 @@ The _English_ datafiles have not been released by neo Software since they do not
 Mouse control does not work properly. Please use the keys for now.
 
 Enjoy! 
+
+# Developer Info
+The intro animation is stored in IFF ANIM format.
+The PC sound samples are in VOC format. the text files are (IIRC) plain ISO-8859-1 text with (XOR) encryption.
+The music IIRC is in HSC tracker format (Adplug can play it).
+To do the music we use a Yamaha chip (i think it's the SoundBlaster or Adlib one) emulator.
+The game images are also stored in IFF ILBM format.
+
+The game was developed by "...and avoid panic." i assume it was a development team inside NEO.
+
+The main game developer was AFAIK [Kaweh Kazemi](http://www.mobygames.com/developer/sheet/view/developerId,57034/) from Austria. Hannes Seifert wrote the sound code (HSC tracker).
+
+The English translation was done by, I think, Kompart UK. 
