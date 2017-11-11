@@ -58,7 +58,7 @@ Enjoy!
 
 # Developer Info
 The intro animation is stored in [IFF-ANIM](http://wiki.amigaos.net/wiki/ANIM_IFF_CEL_Animations) format. The game images are also stored in [IFF-ILBM](http://wiki.amigaos.net/wiki/ILBM_IFF_Interleaved_Bitmap) format.
-the text files are (IIRC) plain [Latin-1](https://en.wikipedia.org/wiki/ISO/IEC_8859-1) text with (XOR) encryption with a 1 byte key.
+The text files are (IIRC) plain [Latin-1](https://en.wikipedia.org/wiki/ISO/IEC_8859-1) text (XOR) encrypted with a 1 byte key.
 
 The PC sound samples are in [Creative Voice (VOC)](http://sox.sourceforge.net/AudioFormats-11.html) format. The music is in HSC-Tracker format ([AdPlug](http://adplug.sourceforge.net/) can play it).
 To do the music we use a Yamaha chip (i think it's the SoundBlaster or Adlib one) emulator.
