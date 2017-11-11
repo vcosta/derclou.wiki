@@ -67,4 +67,4 @@ The game was developed by "...and avoid panic." I assume it was a development te
 
 The main game developer was AFAIK [Kaweh Kazemi](http://www.mobygames.com/developer/sheet/view/developerId,57034/) from Austria. Hannes Seifert wrote the sound code (HSC tracker). Both from neo.
 
-The English translation was done by, I think, Kompart UK. 
+The English translation was done by, I think, someone at Kompart UK. 
