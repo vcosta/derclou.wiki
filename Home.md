@@ -44,8 +44,6 @@ It also autodetects the language: German/English/French/Spanish/Slovak.
 
 The game tries to load the datafiles from the directory pointed by the environment variable `DERCLOU_ROOTDIR`. Failing that it will try to load them from the _current directory_.
 
-_`DERCLOU_ROOTDIR` seems busted. Please use the current directory for now._
-
 The free datafiles _(German)_ can no longer be downloaded from the neo website. The website has been down for some time. I put these files in a tarball here (2.3M).
 
 Just `cd` into the created directory and run `derclou` to play.
