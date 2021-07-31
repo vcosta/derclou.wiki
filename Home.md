@@ -4,9 +4,7 @@
 * neo Software Produktions GmbH
 
 ### Port by
-* Vasco Alexandre da Silva Costa
-
-<a href='https://ko-fi.com/vascoalexandre' target='_blank'><img height='35' style='border:0px;height:46px;' src='https://az743702.vo.msecnd.net/cdn/kofi3.png?v=0' border='0' alt='Buy Me a Coffee at ko-fi.com' />
+* Vasco Alexandre da Silva Costa <a href='https://ko-fi.com/vascoalexandre' target='_blank'><img height='35' style='border:0px;height:46px;' src='https://az743702.vo.msecnd.net/cdn/kofi3.png?v=0' border='0' alt='Buy Me a Coffee at ko-fi.com' />
 
 ### Thanks to
 * [Thomas Trummer](http://www.antaresdesign.de/theclue!/) for the HSC music code and valuable insight
